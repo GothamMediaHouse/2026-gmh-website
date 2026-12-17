@@ -207,7 +207,7 @@ img,video{display:block;max-width:100%;height:auto}
   .ch-head{grid-template-columns:1fr}
   .ch-head h2{font-size:32px}
   .ch-pics{grid-template-columns:1fr;grid-template-rows:auto}
-  .ch-pics img:first-child{grid-row:auto}
+  .ch-pics img,.ch-pics img:first-child{grid-row:auto;height:auto}
   .ch-pics.one img{aspect-ratio:16/9}
 }
 
