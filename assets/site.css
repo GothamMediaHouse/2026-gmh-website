@@ -256,3 +256,4 @@ img,video{display:block;max-width:100%;height:auto}
   .svc-text .detail{font-size:17px}
 }
 a.btn-solid{display:inline-flex;align-items:center}
+.site-footer .foot-cta{color:var(--ink);font-weight:500}.site-footer .foot-cta:hover{text-decoration:underline;text-underline-offset:4px;opacity:1}
