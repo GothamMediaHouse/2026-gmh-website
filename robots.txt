@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /admin.html
+Disallow: /add-media.html
+
+Sitemap: https://gothammediahouse.com/sitemap.xml
