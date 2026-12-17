@@ -50,6 +50,9 @@
 
   // Inquiry form: same endpoint and fields as before (emails info@ via Showcaller Studio's sender).
   var form = document.getElementById('inquiryForm');
+  // A Services page link can preselect the project type (contact/?type=...).
+  if (form) { try { var want = new URLSearchParams(location.search).get('type');
+    if (want) form.querySelectorAll('input[name="type"]').forEach(function(r){ if (r.value === want) r.checked = true; }); } catch(e){} }
   if (form) {
     var ENDPOINT = 'https://showcallerstudio.com/api/gmh-inquiry';
     var status = document.getElementById('inqStatus');
